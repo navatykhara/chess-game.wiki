@@ -5,4 +5,4 @@ Current Progress:
 1. [x]Colour Differentiation
 1. [x]Friendly Fire Disabled
 1. [x]Check System
-1. [ ]Check Mate System 
+1. [x]Check Mate System 
