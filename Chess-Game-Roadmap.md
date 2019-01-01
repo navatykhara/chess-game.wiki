@@ -1,8 +1,10 @@
 Current Progress:
 
-``__1.Unique Chess Pieces__``
-``__2.Capture System__``
-``__3.Colour Differentiation__``
-``__4.Friendly Fire Disabled__``
-``__5.Check System__``
+1.Unique Chess Pieces
+2.Capture System
+3.Colour Differentiation
+4.Friendly Fire Disabled
+5.Check System
+***
+
 6.Check Mate System
